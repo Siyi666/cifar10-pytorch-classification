@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-07-19T14:47:02",
+  "pytorch_version": "2.12.0.dev20260408+cu128",
+  "torchvision_version": "0.27.0.dev20260407+cu128",
+  "cuda_available": true,
+  "cuda_version": "12.8",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "effective_epochs": 20,
+  "train_size": 45000,
+  "validation_size": 5000,
+  "test_size": 10000,
+  "arguments": {
+    "project_dir": "D:\\dachuang\\MYpytor\\CIFAR10",
+    "epochs": 20,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0005,
+    "num_workers": 2,
+    "val_size": 5000,
+    "seed": 42,
+    "smoke_test": false,
+    "no_download": false,
+    "cpu": false,
+    "no_amp": false
+  }
+}
